@@ -1,0 +1,61 @@
+{
+  "name": "vardic",
+  "version": "1.0.0",
+  "description": "Official Vardic SDK for JavaScript: UK vehicle data (DVLA and MOT), company checks, sanctions screening, company monitoring, postcodes and fuel prices on one API key.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "vardic",
+    "sdk",
+    "api-client",
+    "uk",
+    "dvla",
+    "mot-history",
+    "vehicle-data",
+    "companies-house",
+    "company-check",
+    "kyb",
+    "sanctions",
+    "sanctions-screening",
+    "eori",
+    "postcode",
+    "fuel-prices",
+    "webhooks"
+  ],
+  "homepage": "https://vardic.dev",
+  "bugs": {
+    "url": "https://github.com/vardic-dev/vardic-node/issues",
+    "email": "hello@vardic.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vardic-dev/vardic-node.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "author": "Vardic <hello@vardic.dev>"
+}
