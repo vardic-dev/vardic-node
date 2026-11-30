@@ -1,6 +1,6 @@
 # Vardic for JavaScript
 
-[![CI](https://github.com/vardic-dev/vardic-node/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/vardic-node/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![npm](https://img.shields.io/npm/v/vardic)](https://www.npmjs.com/package/vardic) [![CI](https://github.com/vardic-dev/vardic-node/actions/workflows/ci.yml/badge.svg)](https://github.com/vardic-dev/vardic-node/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
 The official JavaScript SDK for [Vardic](https://vardic.dev): UK vehicle data, company checks, sanctions screening, company monitoring, postcodes and fuel prices on one API key.
 
